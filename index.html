@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <title>Joust</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script type="module" src="GUI.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/cavalo_branco1.png">
+
+</head>
+
+<body>
+  <table>
+    <caption class="caption-top text-black">Joust</caption>
+    <tbody></tbody>
+  </table>
+
+  <form action="#" class="container mb-2">
+    <div class="d-flex justify-content-center mt-2 gap-2 align-items-center">
+      <div class="p-2 mt-2"><label for="rows">Tabuleiro:</label></div>
+      <div class="p-2">
+        <input type="number" name="rows" min="8" max="8" value="8" class="form-control" aria-label="Linhas"
+          title="Linhas (fixo em 8)">
+      </div>
+      <div class="p-2 mt-2">x</div>
+      <div class="p-2">
+        <input type="number" name="cols" min="8" max="8" value="8" class="form-control" aria-label="Colunas"
+          title="Colunas (fixo em 8)">
+      </div>
+      <div class="p-2">
+        <input type="button" name="start" value="Iniciar" class="btn btn-primary">
+      </div>
+    </div>
+  </form>
+
+  <p id="message"></p>
+</body>
+
+</html>
